@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img">
+<title>Pipe-S Suppliers</title>
+<g id="Pipe-S">
+<path d="M125 24H60a28 28 0 0 0 0 56h40" fill="none" stroke="#0B2545" stroke-width="26"/>
+<path d="M80 80h20a28 28 0 0 1 0 56H35" fill="none" stroke="#0066CC" stroke-width="26"/>
+<g fill="#00B4D8"><rect x="118" y="5" width="14" height="38" rx="3"/><rect x="28" y="117" width="14" height="38" rx="3"/></g>
+<path d="M108 11v26M52 123v26" stroke="white" stroke-width="4"/>
+</g></svg>
