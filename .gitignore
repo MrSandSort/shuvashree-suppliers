@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+# Local source documents and unpublished pricing data
+*.xlsx
+*.pdf
+branding/
+scripts/
+src/prices.json
+src/Prices.jsx
+.env*
+.DS_Store
